@@ -1,10 +1,11 @@
-# Create_Nested_Folders.scpt
+
 
 A simple script for creating a root folder and subfolders inside iphone/ipad/ipod music app.
 This script creates a root folder named 'Albums:All' and 26 sub folders named 'A_albums' through 'Z_album' .
 It will skip creation of folder if it alreasy exists in the device. 
 
 [[images/iTunes_folder_tree.png]]
+
 You can modify the script to meet your folder name requirement.
 
 
